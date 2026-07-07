@@ -4,13 +4,18 @@ import kz.nurs.springpatterns.dao.EmployeeDao;
 import kz.nurs.springpatterns.dao.EmployeeDaoHibernateMockImpl;
 import kz.nurs.springpatterns.dao.EmployeeDaoJDBCMockImpl;
 import kz.nurs.springpatterns.entity.Employee;
+import org.springframework.stereotype.Service;
 
 import java.util.List;
 
+@Service
 public class EmployeeServiceImpl implements EmployeeService {
 
-    private EmployeeDao employeeDao = new EmployeeDaoJDBCMockImpl();
-//    private EmployeeDao employeeDao = new EmployeeDaoHibernateMockImpl();
+    private EmployeeDao employeeDao;
+
+    public EmployeeServiceImpl(EmployeeDao employeeDao) {
+        this.employeeDao = employeeDao;
+    }
 
     @Override
     public Employee getById(Long id) {
