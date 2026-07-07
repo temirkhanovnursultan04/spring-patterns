@@ -8,7 +8,7 @@
         <version>4.1.0</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
-    <groupId>by.javaguru.jdmik18</groupId>
+    <groupId>kz.nurs</groupId>
     <artifactId>spring-patterns</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>spring-patterns</name>
@@ -33,6 +33,12 @@
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-webmvc</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-aop</artifactId>
+            <version>3.3.0</version>
         </dependency>
 
         <dependency>
