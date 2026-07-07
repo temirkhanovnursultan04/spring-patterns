@@ -1,4 +1,4 @@
-package by.javaguru.jdmik18.springpatterns;
+package kz.nurs.springpatterns;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
